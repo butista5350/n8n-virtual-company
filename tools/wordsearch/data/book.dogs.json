@@ -1,0 +1,186 @@
+{
+ "title": "Large Print Dogs Word Search",
+ "subtitle": "100 Puzzles for Seniors and Dog Lovers",
+ "volume": "Volume 1",
+ "author": "H. Eagle",
+ "year": 2026,
+ "grid_size": 13,
+ "seed": 47,
+ "puzzle_count": 100,
+ "themes_file": "themes_dogs.json",
+ "fact_label": "Dog Fact",
+ "back_cover_text": "Spend a happy hour with man's best friend. Each of the 100 puzzles hides 12 dog words in big, clear letters, from favorite breeds and tricks to walks, treats and naptime, with a fun dog fact or tip on every page. Solutions, a walk log and a \"Breeds I Have Met\" checklist are inside.",
+ "bonus_pages": [
+  {
+   "kind": "log",
+   "title": "Walk and Play Log",
+   "subtitle": "Note your walks, games and favorite spots.",
+   "columns": [
+    [
+     "Date",
+     0.17
+    ],
+    [
+     "Where",
+     0.33
+    ],
+    [
+     "How Long",
+     0.2
+    ],
+    [
+     "Notes",
+     0.3
+    ]
+   ]
+  },
+  {
+   "kind": "log",
+   "title": "Vet and Care Log",
+   "subtitle": "Keep track of checkups, grooming and care.",
+   "columns": [
+    [
+     "Date",
+     0.17
+    ],
+    [
+     "Visit or Care",
+     0.38
+    ],
+    [
+     "Notes",
+     0.45
+    ]
+   ]
+  },
+  {
+   "kind": "checklist",
+   "title": "Breeds I Have Met",
+   "subtitle": "Tick each breed you meet on your walks.",
+   "items": [
+    "Labrador Retriever",
+    "Golden Retriever",
+    "German Shepherd",
+    "Beagle",
+    "Poodle",
+    "Bulldog",
+    "Dachshund",
+    "Boxer",
+    "Corgi",
+    "Siberian Husky",
+    "Border Collie",
+    "Shih Tzu",
+    "Yorkshire Terrier",
+    "Chihuahua",
+    "Pug",
+    "Great Dane",
+    "Dalmatian",
+    "Cocker Spaniel",
+    "Bernese Mountain Dog",
+    "Australian Shepherd"
+   ],
+   "extra_label": "More breeds I have met:"
+  },
+  {
+   "kind": "lines",
+   "title": "Dog Notes"
+  }
+ ],
+ "cover": {
+  "layout": "sunrise",
+  "scene": "dogs",
+  "tag": "A GIFT FOR DOG LOVERS",
+  "headline": "LARGE PRINT",
+  "main": "DOGS",
+  "sub": "WORD SEARCH",
+  "audience": "100 PUZZLES FOR SENIORS & DOG LOVERS",
+  "teaser": [
+   [
+    "PUPPY",
+    1,
+    1,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    "BONE",
+    2,
+    8,
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    "WOOF",
+    4,
+    2,
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    "PAW",
+    5,
+    0,
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    "FETCH",
+    8,
+    3,
+    [
+     0,
+     1
+    ]
+   ]
+  ],
+  "ribbon": "BIG CLEAR LETTERS  •  A DOG FACT ON EVERY PAGE  •  WALK LOG INSIDE",
+  "back_title": [
+   "Big print.",
+   "Happy tails!"
+  ],
+  "features": [
+   "100 dog-themed puzzles",
+   "Extra-large, easy-to-read letters",
+   "A dog fact or tip on every page",
+   "Walk log, care log & breed checklist",
+   "One puzzle per page, solutions at the back"
+  ],
+  "gift_line": "A thoughtful gift for anyone who loves dogs.",
+  "dogs": [
+   "golden",
+   "beagle",
+   "spotty"
+  ],
+  "tiles": "DOGS"
+ },
+ "cover_palette": {
+  "sky_top": "#8ECAE6",
+  "sky_mid": "#CDEFFA",
+  "sky_glow": "#FFD6A5",
+  "sky_low": "#FFF3C4",
+  "sun": "#FFD166",
+  "ray": "#FFB703",
+  "ink": "#264653",
+  "coral": "#E76F51",
+  "teal": "#2A9D8F",
+  "orange": "#F4A261",
+  "leaf": "#80C77F",
+  "leaf_dark": "#4F9A4E",
+  "bark": "#7A4E2D",
+  "card": "#FFFDF7",
+  "accent": "#FFD166",
+  "mint": "#A0E7E5",
+  "sky": "#BDE0FE",
+  "text": "#FFFFFF",
+  "bg_top": "#8ECAE6",
+  "bg_bottom": "#FFE8A3"
+ }
+}

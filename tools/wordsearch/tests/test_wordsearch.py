@@ -215,10 +215,27 @@ class TestBakingEdition(unittest.TestCase):
         self.assertIn("BAKING", PdfReader(self.cover).pages[0].extract_text())
 
 
+class TestDogsEdition(unittest.TestCase):
+    def test_book_and_cover(self):
+        with open(os.path.join(ROOT, "data", "book.dogs.json"), encoding="utf-8") as f:
+            cfg = json.load(f)
+        tmp = tempfile.mkdtemp()
+        interior = os.path.join(tmp, "d.pdf")
+        pages = gb.build(cfg, os.path.join(ROOT, "data", "themes_dogs.json"), interior)
+        self.assertEqual(pages, 132)
+        back = " ".join(p.extract_text() for p in PdfReader(interior).pages[-4:])
+        self.assertIn("Walk and Play Log", back)
+        self.assertIn("Breeds I Have Met", back)
+        cover = os.path.join(tmp, "dc.pdf")
+        gc.build(cfg, pages, cover)
+        self.assertEqual(cfg["cover"]["scene"], "dogs")
+        self.assertIn("DOGS", PdfReader(cover).pages[0].extract_text())
+
+
 class TestThemeData(unittest.TestCase):
     def test_no_word_hidden_inside_another(self):
         """A word inside another word of the same puzzle (BERRY / RASPBERRY) confuses solvers."""
-        for fname in ("themes_birds.json", "themes_baking.json"):
+        for fname in ("themes_birds.json", "themes_baking.json", "themes_dogs.json"):
             themes = json.load(open(os.path.join(ROOT, "data", fname), encoding="utf-8"))
             self.assertEqual(len(themes), 100, fname)
             for name, v in themes.items():

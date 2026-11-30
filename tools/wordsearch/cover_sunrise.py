@@ -328,6 +328,124 @@ def gingham(c, x0, x1, top_pts, ybot=0, col="#E63946"):
     c.restoreState()
 
 
+# ---------- dogs scene pieces (original drawn shapes) ----------
+DOGS = {
+    "golden": dict(fur="#E9A23B", shade="#C9822A", ear="#B8691F", chest="#F6C877", collar="#E63946"),
+    "beagle": dict(fur="#B86B2E", shade="#3B2A20", ear="#8A4B1E", chest="#FFFFFF", collar="#3A86FF"),
+    "spotty": dict(fur="#FFFFFF", shade="#E6E6E6", ear="#2B2B2B", chest="#FFFFFF", collar="#2A9D8F"),
+}
+
+
+def pawprint(c, x, y, s, col):
+    c.setFillColor(col)
+    c.ellipse(x - 7 * s, y - 6 * s, x + 7 * s, y + 5 * s, stroke=0, fill=1)
+    for dx, dy in ((-8, 8), (-3, 12), (3, 12), (8, 8)):
+        c.circle(x + dx * s, y + dy * s, 2.8 * s, stroke=0, fill=1)
+
+
+def bone(c, x, y, s, col=white, ang=0):
+    c.saveState()
+    c.translate(x, y)
+    c.rotate(ang)
+    c.setFillColor(col)
+    c.roundRect(-16 * s, -4 * s, 32 * s, 8 * s, 3 * s, stroke=0, fill=1)
+    for dx in (-16, 16):
+        for dy in (-4, 4):
+            c.circle(dx * s, dy * s, 5 * s, stroke=0, fill=1)
+    c.restoreState()
+
+
+def dog(c, x, y, s, kind="golden", flip=False):
+    """Sitting cartoon dog facing right; (x, y) = paws on the ground."""
+    d = {k: HexColor(v) for k, v in DOGS[kind].items()}
+    c.saveState()
+    c.translate(x, y)
+    c.scale(-s if flip else s, s)
+    # tail
+    c.setStrokeColor(d["fur"])
+    c.setLineWidth(9)
+    c.setLineCap(1)
+    p = c.beginPath()
+    p.moveTo(-30, 14)
+    p.curveTo(-52, 18, -58, 40, -50, 56)
+    c.drawPath(p, stroke=1, fill=0)
+    # body
+    _path(c, lambda p: (p.moveTo(-38, 0), p.lineTo(26, 0), p.curveTo(32, 22, 28, 50, 16, 64),
+                        p.curveTo(2, 72, -30, 56, -40, 32), p.curveTo(-44, 16, -42, 4, -38, 0), p.close()), d["fur"])
+    c.setFillColor(d["shade"])
+    c.circle(-22, 20, 19, stroke=0, fill=1)
+    c.setFillColor(d["fur"])
+    c.circle(-20, 22, 16, stroke=0, fill=1)
+    # chest
+    _path(c, lambda p: (p.moveTo(6, 4), p.curveTo(26, 6, 30, 40, 20, 58), p.curveTo(12, 44, 6, 24, 6, 4), p.close()), d["chest"])
+    # front legs + paws
+    c.setFillColor(d["fur"])
+    c.roundRect(4, 0, 12, 40, 6, stroke=0, fill=1)
+    c.roundRect(17, 0, 12, 40, 6, stroke=0, fill=1)
+    c.setFillColor(HexColor("#FFFFFF") if kind != "spotty" else HexColor("#F2F2F2"))
+    c.ellipse(2, -2, 18, 7, stroke=0, fill=1)
+    c.ellipse(15, -2, 31, 7, stroke=0, fill=1)
+    # head
+    c.setFillColor(d["fur"])
+    c.circle(22, 84, 22, stroke=0, fill=1)
+    if kind == "beagle":  # dark saddle + white blaze
+        c.setFillColor(d["shade"])
+        c.ellipse(-30, 30, 4, 58, stroke=0, fill=1)
+        c.setFillColor(white)
+        _path(c, lambda p: (p.moveTo(30, 104), p.curveTo(26, 92, 30, 80, 40, 74), p.lineTo(44, 86), p.close()), white)
+    if kind == "spotty":
+        c.setFillColor(HexColor("#2B2B2B"))
+        for sx, sy, r in ((-24, 30, 5), (-8, 46, 4), (-30, 12, 4), (12, 92, 3.5), (-14, 22, 3), (4, 26, 3)):
+            c.circle(sx, sy, r, stroke=0, fill=1)
+    # snout, nose, tongue
+    c.setFillColor(d["chest"] if kind != "golden" else HexColor("#F3C26B"))
+    c.ellipse(32, 68, 60, 88, stroke=0, fill=1)
+    c.setFillColor(HexColor("#FF8FAB"))
+    c.ellipse(40, 62, 50, 74, stroke=0, fill=1)
+    c.setFillColor(HexColor("#1B1B1B"))
+    c.circle(58, 82, 5.5, stroke=0, fill=1)
+    c.setStrokeColor(HexColor("#1B1B1B"))
+    c.setLineWidth(2)
+    p = c.beginPath()
+    p.moveTo(36, 74)
+    p.curveTo(42, 70, 50, 70, 56, 75)
+    c.drawPath(p, stroke=1, fill=0)
+    # eye
+    c.setFillColor(HexColor("#1B1B1B"))
+    c.circle(30, 90, 4.2, stroke=0, fill=1)
+    c.setFillColor(white)
+    c.circle(31.4, 91.6, 1.5, stroke=0, fill=1)
+    # floppy ear
+    _path(c, lambda p: (p.moveTo(6, 100), p.curveTo(-6, 92, -4, 70, 6, 64), p.curveTo(16, 62, 20, 80, 18, 98), p.close()), d["ear"])
+    # collar + tag
+    c.setFillColor(d["collar"])
+    c.roundRect(4, 58, 32, 8, 4, stroke=0, fill=1)
+    c.setFillColor(HexColor("#FFD166"))
+    c.circle(24, 54, 4.5, stroke=0, fill=1)
+    c.restoreState()
+
+
+def doghouse(c, x, y, s, pal):
+    c.saveState()
+    c.translate(x, y)
+    c.scale(s, s)
+    c.setFillColor(HexColor("#FFB4A2"))
+    c.rect(-50, 0, 100, 70, stroke=0, fill=1)
+    _path(c, lambda p: (p.moveTo(-62, 66), p.lineTo(0, 116), p.lineTo(62, 66), p.close()), HexColor(pal["coral"]))
+    c.setFillColor(HexColor("#5C3D2E"))
+    p = c.beginPath()
+    p.moveTo(-22, 0)
+    p.lineTo(-22, 30)
+    p.curveTo(-22, 56, 22, 56, 22, 30)
+    p.lineTo(22, 0)
+    p.close()
+    c.drawPath(p, stroke=0, fill=1)
+    c.setFillColor(white)
+    c.roundRect(-26, 78, 52, 16, 5, stroke=0, fill=1)
+    pawprint(c, 0, 84, 0.45, HexColor(pal["ink"]))
+    c.restoreState()
+
+
 def pill(c, x, y, w, h, col):
     c.setFillColor(col)
     c.roundRect(x, y, w, h, h / 2, stroke=0, fill=1)
@@ -386,8 +504,11 @@ def draw_front(c, fx0, oy, trim_w, pal, cfg):
     sun(c, fx0 + trim_w - 62, Y(445), 54, pal)
     cloud(c, fx0 + 22, Y(470), 0.9)
     bakery = cv.get("scene") == "bakery"
+    dogs = cv.get("scene") == "dogs"
     for dx, dy, s in ((70, 515, 0.8), (104, 530, 0.6), (40, 735, 0.7)):
-        if bakery:
+        if dogs:
+            pawprint(c, fx0 + dx, Y(dy), s * 1.1, ink)
+        elif bakery:
             heart(c, fx0 + dx, Y(dy), s * 0.9, coral)
         else:
             flyer(c, fx0 + dx, Y(dy), s, ink)
@@ -445,6 +566,16 @@ def draw_front(c, fx0, oy, trim_w, pal, cfg):
         cupcake(c, card_x + 62, by + 2, 0.95)
         pie(c, card_x + 182, by + 4, 1.15)
         loaf(c, card_x + 298, by + 2, 0.95)
+    elif dogs:
+        kinds = cv.get("dogs", ["golden", "beagle", "spotty"])[:3]
+        spots = ((70, 0.95, False), (190, 0.85, False), (304, 0.9, True))
+        for kind, (dx, s, flip) in zip(kinds, spots):
+            dog(c, card_x + dx, by - 4, s, kind, flip)
+        c.setFillColor(HexColor("#FFD60A"))
+        c.circle(card_x + 248, by + 7, 10, stroke=0, fill=1)
+        c.setStrokeColor(white)
+        c.setLineWidth(2)
+        c.arc(card_x + 240, by - 1, card_x + 256, by + 15, 200, 140)
     else:
         c.saveState()
         c.setStrokeColor(HexColor(pal["bark"]))
@@ -546,8 +677,12 @@ def draw_back(c, bx_trim0, oy, trim_w, pal, cfg):
     Y = lambda v: oy + v - 9
     left = bx_trim0 + 36
     bakery = cv.get("scene") == "bakery"
+    dogs = cv.get("scene") == "dogs"
     cloud(c, bx_trim0 + 380, Y(700), 0.8)
-    if bakery:
+    if dogs:
+        pawprint(c, bx_trim0 + 470, Y(735), 1.0, ink)
+        pawprint(c, bx_trim0 + 505, Y(718), 0.8, ink)
+    elif bakery:
         heart(c, bx_trim0 + 470, Y(735), 0.9, coral)
         heart(c, bx_trim0 + 505, Y(718), 0.7, coral)
     else:
@@ -597,19 +732,25 @@ def draw_back(c, bx_trim0, oy, trim_w, pal, cfg):
         p.lineTo(bx_trim0 + trim_w, 0)
         p.close()
         c.drawPath(p, stroke=0, fill=1)
-        hx = left + 70
-        c.setFillColor(HexColor(pal["bark"]))
-        c.rect(hx - 4, Y(40), 8, 110, stroke=0, fill=1)
-        c.setFillColor(HexColor("#FFB4A2"))
-        c.rect(hx - 34, Y(140), 68, 60, stroke=0, fill=1)
-        _path(c, lambda p: (p.moveTo(hx - 44, Y(198)), p.lineTo(hx, Y(236)), p.lineTo(hx + 44, Y(198)), p.close()), coral)
-        c.setFillColor(HexColor("#5C3D2E"))
-        c.circle(hx, Y(174), 12, stroke=0, fill=1)
-        c.setStrokeColor(HexColor("#5C3D2E"))
-        c.setLineWidth(3)
-        c.line(hx, Y(152), hx + 20, Y(152))
-        kinds = cv.get("birds", ["cardinal", "goldfinch", "bluebird"])
-        bird(c, hx + 110, Y(92), 0.8, kinds[-1], flip=True)
+        if dogs:
+            doghouse(c, left + 75, Y(70), 1.0, pal)
+            kinds = cv.get("dogs", ["golden", "beagle", "spotty"])
+            dog(c, left + 320, Y(70), 0.8, kinds[0], flip=True)
+            bone(c, left + 150, Y(50), 0.9, white, 15)
+        else:
+            hx = left + 70
+            c.setFillColor(HexColor(pal["bark"]))
+            c.rect(hx - 4, Y(40), 8, 110, stroke=0, fill=1)
+            c.setFillColor(HexColor("#FFB4A2"))
+            c.rect(hx - 34, Y(140), 68, 60, stroke=0, fill=1)
+            _path(c, lambda p: (p.moveTo(hx - 44, Y(198)), p.lineTo(hx, Y(236)), p.lineTo(hx + 44, Y(198)), p.close()), coral)
+            c.setFillColor(HexColor("#5C3D2E"))
+            c.circle(hx, Y(174), 12, stroke=0, fill=1)
+            c.setStrokeColor(HexColor("#5C3D2E"))
+            c.setLineWidth(3)
+            c.line(hx, Y(152), hx + 20, Y(152))
+            kinds = cv.get("birds", ["cardinal", "goldfinch", "bluebird"])
+            bird(c, hx + 110, Y(92), 0.8, kinds[-1], flip=True)
         sunc, orange = HexColor(pal["sun"]), HexColor(pal["orange"])
         for x, yv, r, colr in ((left + 200, 88, 11, pal["sun"]), (left + 240, 70, 12, "#FF8FAB"), (left + 15, 60, 10, "#CDB4DB")):
             flower(c, x, Y(yv), r, HexColor(colr), orange if colr == pal["sun"] else sunc)

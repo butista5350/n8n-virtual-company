@@ -1,0 +1,1702 @@
+{
+ "Popular Breeds": {
+  "words": [
+   "LABRADOR",
+   "RETRIEVER",
+   "POODLE",
+   "BEAGLE",
+   "BULLDOG",
+   "BOXER",
+   "DACHSHUND",
+   "ROTTWEILER",
+   "CORGI",
+   "HUSKY",
+   "SHIHTZU",
+   "COLLIE"
+  ],
+  "fact": "The Labrador Retriever has long been one of America's favorite breeds."
+ },
+ "Small but Mighty": {
+  "words": [
+   "CHIHUAHUA",
+   "DACHSHUND",
+   "MINIPIN",
+   "JACKRUSSELL",
+   "SCHNAUZER",
+   "CORGI",
+   "BEAGLE",
+   "FRENCHIE",
+   "BICHON",
+   "BOSTONTERRIER",
+   "WESTIE",
+   "SCOTTIE"
+  ],
+  "fact": "The Chihuahua is often called the smallest dog breed in the world."
+ },
+ "Gentle Giants": {
+  "words": [
+   "GREATDANE",
+   "MASTIFF",
+   "STBERNARD",
+   "NEWFOUNDLAND",
+   "LEONBERGER",
+   "WOLFHOUND",
+   "GREATPYRENEES",
+   "KOMONDOR",
+   "AKITA",
+   "BERNESE",
+   "DEERHOUND",
+   "KUVASZ"
+  ],
+  "fact": "Newfoundlands have webbed feet and are famous for water rescue."
+ },
+ "Puppy Love": {
+  "words": [
+   "PUPPY",
+   "LITTER",
+   "WHELP",
+   "CUDDLE",
+   "NAP",
+   "PLAY",
+   "CHEW",
+   "TEETHING",
+   "TINY",
+   "PAWS",
+   "WIGGLE",
+   "SNUGGLE"
+  ],
+  "fact": "Puppies are born with their eyes closed; they open at about two weeks old."
+ },
+ "Toy Box": {
+  "words": [
+   "BALL",
+   "ROPE",
+   "FLYINGDISC",
+   "SQUEAKER",
+   "CHEWTOY",
+   "BONE",
+   "PLUSHIE",
+   "TUGTOY",
+   "PUZZLE",
+   "RING",
+   "ANTLER",
+   "STICK"
+  ],
+  "fact": "Rotate your dog's toys each week so old favorites feel new again."
+ },
+ "Good Dog Commands": {
+  "words": [
+   "SIT",
+   "STAY",
+   "DOWN",
+   "COME",
+   "HEEL",
+   "SHAKE",
+   "ROLLOVER",
+   "SPEAK",
+   "WAIT",
+   "LEAVEIT",
+   "DROPIT",
+   "FETCH"
+  ],
+  "fact": "Keep training sessions short, five to ten minutes, and end on a success."
+ },
+ "Walk Time": {
+  "words": [
+   "LEASH",
+   "COLLAR",
+   "HARNESS",
+   "PARK",
+   "SIDEWALK",
+   "SNIFF",
+   "TRAIL",
+   "BAGS",
+   "WATER",
+   "STROLL",
+   "MORNING",
+   "EVENING"
+  ],
+  "fact": "Let your dog sniff on walks; it exercises the mind as well as the nose."
+ },
+ "At the Dog Park": {
+  "words": [
+   "FENCE",
+   "GATE",
+   "BENCH",
+   "FOUNTAIN",
+   "AGILITY",
+   "FETCH",
+   "PLAYMATES",
+   "RUN",
+   "CHASE",
+   "TUMBLE",
+   "BARK",
+   "GRASS"
+  ],
+  "fact": "Visit the dog park at quiet times first so a new dog can settle in."
+ },
+ "Grooming Day": {
+  "words": [
+   "BRUSH",
+   "COMB",
+   "BATH",
+   "SHAMPOO",
+   "TOWEL",
+   "NAILS",
+   "CLIPPERS",
+   "TRIM",
+   "FLUFF",
+   "DRYER",
+   "GROOMER",
+   "SHINY"
+  ],
+  "fact": "Dogs with double coats shed heavily, often twice a year."
+ },
+ "Dinner Bowl": {
+  "words": [
+   "KIBBLE",
+   "BOWL",
+   "WATER",
+   "TREATS",
+   "BISCUIT",
+   "CHEW",
+   "DINNER",
+   "BREAKFAST",
+   "CRUNCH",
+   "MEAL",
+   "PORTION",
+   "FRESH"
+  ],
+  "fact": "Fresh, clean water should always be within your dog's reach."
+ },
+ "Herding Dogs": {
+  "words": [
+   "BORDERCOLLIE",
+   "SHEEPDOG",
+   "KELPIE",
+   "BRIARD",
+   "CORGI",
+   "AUSTRALIAN",
+   "SHELTIE",
+   "PULI",
+   "BOUVIER",
+   "MALINOIS",
+   "CATTLEDOG",
+   "BERGAMASCO"
+  ],
+  "fact": "Border Collies herd with an intense stare that shepherds call the eye."
+ },
+ "Hounds": {
+  "words": [
+   "BEAGLE",
+   "BASSET",
+   "BLOODHOUND",
+   "GREYHOUND",
+   "WHIPPET",
+   "AFGHAN",
+   "SALUKI",
+   "BASENJI",
+   "COONHOUND",
+   "HARRIER",
+   "FOXHOUND",
+   "BORZOI"
+  ],
+  "fact": "The Basenji is called the barkless dog; it yodels instead."
+ },
+ "Terrier Pack": {
+  "words": [
+   "AIREDALE",
+   "SCOTTIE",
+   "WESTIE",
+   "CAIRN",
+   "FOXTERRIER",
+   "BULLTERRIER",
+   "JACKRUSSELL",
+   "BEDLINGTON",
+   "NORFOLK",
+   "NORWICH",
+   "WELSH",
+   "SKYE"
+  ],
+  "fact": "Terriers were bred to hunt pests, which is why many of them love to dig."
+ },
+ "Sporting Dogs": {
+  "words": [
+   "POINTER",
+   "SETTER",
+   "SPANIEL",
+   "RETRIEVER",
+   "VIZSLA",
+   "WEIMARANER",
+   "BRITTANY",
+   "LABRADOR",
+   "GOLDEN",
+   "SPRINGER",
+   "COCKER",
+   "CHESAPEAKE"
+  ],
+  "fact": "Retrievers were bred to carry birds back gently, with a soft mouth."
+ },
+ "Dog Sounds": {
+  "words": [
+   "BARK",
+   "WOOF",
+   "YIP",
+   "YAP",
+   "HOWL",
+   "GROWL",
+   "WHINE",
+   "WHIMPER",
+   "ARF",
+   "BAY",
+   "SNORE",
+   "SIGH"
+  ],
+  "fact": "Hounds bay, a long deep call that helps hunters follow them."
+ },
+ "Happy Tails": {
+  "words": [
+   "WAG",
+   "WIGGLE",
+   "ZOOMIES",
+   "BOUNCE",
+   "PLAYBOW",
+   "GRIN",
+   "JUMP",
+   "LICK",
+   "SPIN",
+   "PRANCE",
+   "CUDDLE",
+   "JOY"
+  ],
+  "fact": "A play bow, front down and tail up, is a dog's invitation to play."
+ },
+ "Home Sweet Home": {
+  "words": [
+   "KENNEL",
+   "CRATE",
+   "BED",
+   "BLANKET",
+   "PILLOW",
+   "DOGHOUSE",
+   "ROOF",
+   "DOOR",
+   "YARD",
+   "SHADE",
+   "CUSHION",
+   "CORNER"
+  ],
+  "fact": "With a soft bed and a favorite toy, a crate can become a cozy den."
+ },
+ "Vet Visit": {
+  "words": [
+   "CHECKUP",
+   "VACCINE",
+   "VET",
+   "NURSE",
+   "SCALE",
+   "TEETH",
+   "EARS",
+   "HEART",
+   "LEASH",
+   "TREAT",
+   "EXAM",
+   "HEALTHY"
+  ],
+  "fact": "Yearly checkups help your vet catch small problems early."
+ },
+ "Working Dogs": {
+  "words": [
+   "GUIDE",
+   "SERVICE",
+   "RESCUE",
+   "POLICE",
+   "SEARCH",
+   "SLED",
+   "HERDING",
+   "GUARD",
+   "THERAPY",
+   "DETECTION",
+   "FARM",
+   "TRACKING"
+  ],
+  "fact": "Guide dogs are trained to stop at curbs and steps to keep handlers safe."
+ },
+ "Tasty Treats": {
+  "words": [
+   "BISCUIT",
+   "JERKY",
+   "PEANUTBUTTER",
+   "CARROT",
+   "APPLE",
+   "PUMPKIN",
+   "CHEW",
+   "BONE",
+   "CHEESE",
+   "SWEETPOTATO",
+   "BLUEBERRY",
+   "BACON"
+  ],
+  "fact": "Treats should make up only a small part of a dog's daily food."
+ },
+ "Not for Dogs": {
+  "words": [
+   "CHOCOLATE",
+   "GRAPES",
+   "RAISINS",
+   "ONION",
+   "GARLIC",
+   "XYLITOL",
+   "MACADAMIA",
+   "COFFEE",
+   "CAFFEINE",
+   "YEASTDOUGH",
+   "COOKEDBONES",
+   "CHIVES"
+  ],
+  "fact": "Grapes and raisins can be toxic to dogs, even in small amounts."
+ },
+ "Puppy School": {
+  "words": [
+   "CLASS",
+   "TRAINER",
+   "CLICKER",
+   "TREATS",
+   "PRAISE",
+   "PATIENCE",
+   "SOCIALIZE",
+   "LEASH",
+   "SIT",
+   "GRADUATE",
+   "HOMEWORK",
+   "REWARD"
+  ],
+  "fact": "Reward good behavior right away so your puppy links the treat to it."
+ },
+ "Coats and Colors": {
+  "words": [
+   "BRINDLE",
+   "MERLE",
+   "TAN",
+   "BLACK",
+   "WHITE",
+   "CHOCOLATE",
+   "FAWN",
+   "RED",
+   "BLUE",
+   "TRICOLOR",
+   "SPOTTED",
+   "SABLE"
+  ],
+  "fact": "Dalmatian puppies are born white; their spots appear as they grow."
+ },
+ "British Breeds": {
+  "words": [
+   "BULLDOG",
+   "CORGI",
+   "BEAGLE",
+   "WHIPPET",
+   "SPANIEL",
+   "AIREDALE",
+   "SHEEPDOG",
+   "COLLIE",
+   "MASTIFF",
+   "WESTIE",
+   "LURCHER",
+   "DEERHOUND"
+  ],
+  "fact": "Pembroke Welsh Corgis have long been favorites of the British royal family."
+ },
+ "Breeds From Asia": {
+  "words": [
+   "AKITA",
+   "SHIBAINU",
+   "SHIHTZU",
+   "PEKINGESE",
+   "PUG",
+   "CHOWCHOW",
+   "SHARPEI",
+   "LHASAAPSO",
+   "JAPANESECHIN",
+   "JINDO",
+   "TOSA",
+   "HOKKAIDO"
+  ],
+  "fact": "Chow Chows are known for their blue-black tongues."
+ },
+ "Breeds of Europe": {
+  "words": [
+   "POODLE",
+   "DACHSHUND",
+   "SCHNAUZER",
+   "ROTTWEILER",
+   "DOBERMAN",
+   "BOXER",
+   "WEIMARANER",
+   "PAPILLON",
+   "BICHON",
+   "VIZSLA",
+   "DALMATIAN",
+   "SAMOYED"
+  ],
+  "fact": "Though linked with France, the Poodle began in Germany as a water dog."
+ },
+ "Snow Dogs": {
+  "words": [
+   "HUSKY",
+   "MALAMUTE",
+   "SAMOYED",
+   "SLED",
+   "MUSHER",
+   "SNOW",
+   "ICE",
+   "TEAM",
+   "HARNESS",
+   "TRAIL",
+   "COLD",
+   "FLUFFY"
+  ],
+  "fact": "Many sled dogs have thick double coats and furry feet for deep snow."
+ },
+ "Bath Time": {
+  "words": [
+   "TUB",
+   "SUDS",
+   "BUBBLES",
+   "SHAMPOO",
+   "RINSE",
+   "TOWEL",
+   "SHAKE",
+   "SPLASH",
+   "SOAKED",
+   "WARM",
+   "SCRUB",
+   "FLUFFY"
+  ],
+  "fact": "Use a shampoo made for dogs; human shampoo can dry out their skin."
+ },
+ "A Day Out": {
+  "words": [
+   "BEACH",
+   "LAKE",
+   "HIKE",
+   "CAFE",
+   "PATIO",
+   "PICNIC",
+   "ROADTRIP",
+   "CAR",
+   "WINDOW",
+   "PARK",
+   "FRIENDS",
+   "ADVENTURE"
+  ],
+  "fact": "Carry water and a bowl on long outings; dogs heat up faster than we do."
+ },
+ "Nose to Tail": {
+  "words": [
+   "PAWS",
+   "NOSE",
+   "EARS",
+   "TAIL",
+   "WHISKERS",
+   "SNOUT",
+   "MUZZLE",
+   "COAT",
+   "PADS",
+   "DEWCLAW",
+   "HACKLES",
+   "FLANK"
+  ],
+  "fact": "A dog's nose print is unique, much like a human fingerprint."
+ },
+ "Super Sniffers": {
+  "words": [
+   "NOSE",
+   "SCENT",
+   "SMELL",
+   "SNIFF",
+   "TRACK",
+   "TRAIL",
+   "BLOODHOUND",
+   "BEAGLE",
+   "DETECT",
+   "FIND",
+   "SEARCH",
+   "AROMA"
+  ],
+  "fact": "A dog's sense of smell is many thousands of times keener than ours."
+ },
+ "Dog Names": {
+  "words": [
+   "MAX",
+   "BELLA",
+   "BUDDY",
+   "DAISY",
+   "CHARLIE",
+   "LUCY",
+   "COOPER",
+   "LUNA",
+   "ROCKY",
+   "MOLLY",
+   "SADIE",
+   "BAILEY"
+  ],
+  "fact": "Many of today's most popular dog names are also popular names for people."
+ },
+ "More Dog Names": {
+  "words": [
+   "BEAR",
+   "TUCKER",
+   "DUKE",
+   "ZOE",
+   "PENNY",
+   "ROSIE",
+   "BUSTER",
+   "GINGER",
+   "RUBY",
+   "TEDDY",
+   "WINSTON",
+   "MILO"
+  ],
+  "fact": "Short names with one or two syllables are easy for dogs to recognize."
+ },
+ "Cozy Naptime": {
+  "words": [
+   "NAP",
+   "SNOOZE",
+   "DREAM",
+   "CURL",
+   "BLANKET",
+   "PILLOW",
+   "SOFA",
+   "SUNBEAM",
+   "SNORE",
+   "YAWN",
+   "STRETCH",
+   "COZY"
+  ],
+  "fact": "Adult dogs often sleep 12 to 14 hours a day."
+ },
+ "Rescue and Adopt": {
+  "words": [
+   "SHELTER",
+   "RESCUE",
+   "ADOPT",
+   "FOSTER",
+   "FOREVERHOME",
+   "VOLUNTEER",
+   "KENNEL",
+   "DONATE",
+   "CARE",
+   "LOVE",
+   "SECONDCHANCE",
+   "FAMILY"
+  ],
+  "fact": "Many shelter dogs are already house-trained and ready for a new home."
+ },
+ "Dog Show": {
+  "words": [
+   "RING",
+   "JUDGE",
+   "HANDLER",
+   "BEST",
+   "BREED",
+   "GROUP",
+   "RIBBON",
+   "TROPHY",
+   "STACK",
+   "GAIT",
+   "GROOM",
+   "CHAMPION"
+  ],
+  "fact": "At a dog show, each dog is judged against its own breed's standard."
+ },
+ "Agility Course": {
+  "words": [
+   "JUMP",
+   "TUNNEL",
+   "WEAVE",
+   "POLES",
+   "SEESAW",
+   "TIRE",
+   "AFRAME",
+   "PAUSE",
+   "TABLE",
+   "CLOCK",
+   "HANDLER",
+   "SPEED"
+  ],
+  "fact": "Agility dogs weave in and out of a line of upright poles at top speed."
+ },
+ "Fetch": {
+  "words": [
+   "BALL",
+   "THROW",
+   "CATCH",
+   "RETURN",
+   "DROP",
+   "AGAIN",
+   "RUN",
+   "LEAP",
+   "GRASS",
+   "YARD",
+   "STICK",
+   "TIRED"
+  ],
+  "fact": "Stop a game of fetch while your dog still wants more; it keeps it exciting."
+ },
+ "Rainy Day Dogs": {
+  "words": [
+   "RAINCOAT",
+   "BOOTS",
+   "PUDDLE",
+   "MUD",
+   "TOWEL",
+   "UMBRELLA",
+   "DRIZZLE",
+   "SPLASH",
+   "THUNDER",
+   "INDOORS",
+   "GAMES",
+   "COZY"
+  ],
+  "fact": "Hide-and-seek with treats is a great indoor game on rainy days."
+ },
+ "Summer Dogs": {
+  "words": [
+   "SPRINKLER",
+   "POOL",
+   "SHADE",
+   "SWIM",
+   "BEACH",
+   "SUNSHINE",
+   "FAN",
+   "ICECUBE",
+   "COOL",
+   "SPLASH",
+   "HOSE",
+   "PICNIC"
+  ],
+  "fact": "If pavement is too hot for your hand, it is too hot for your dog's paws."
+ },
+ "Autumn Dogs": {
+  "words": [
+   "LEAVES",
+   "PILE",
+   "PUMPKIN",
+   "SWEATER",
+   "HAYRIDE",
+   "ACORN",
+   "CRISP",
+   "HARVEST",
+   "ORCHARD",
+   "BANDANA",
+   "AUTUMN",
+   "WALK"
+  ],
+  "fact": "Plain cooked pumpkin is a treat many dogs enjoy in small amounts."
+ },
+ "Winter Dogs": {
+  "words": [
+   "SNOW",
+   "SWEATER",
+   "BOOTIES",
+   "FIREPLACE",
+   "BLANKET",
+   "ICICLE",
+   "FROST",
+   "SLED",
+   "MITTENS",
+   "COCOA",
+   "SCARF",
+   "WINTER"
+  ],
+  "fact": "Wipe your dog's paws after winter walks to remove ice and road salt."
+ },
+ "Holiday Dogs": {
+  "words": [
+   "STOCKING",
+   "TREE",
+   "GIFT",
+   "BOW",
+   "RIBBON",
+   "ANTLERS",
+   "SANTA",
+   "WREATH",
+   "COOKIE",
+   "JINGLE",
+   "BELL",
+   "TINSEL"
+  ],
+  "fact": "Keep tinsel and ribbon away from dogs; they are dangerous if swallowed."
+ },
+ "Dog Gear": {
+  "words": [
+   "COLLAR",
+   "LEASH",
+   "HARNESS",
+   "TAG",
+   "MUZZLE",
+   "BOWL",
+   "BED",
+   "CRATE",
+   "COAT",
+   "BOOTS",
+   "BRUSH",
+   "CARRIER"
+  ],
+  "fact": "Put an ID tag with your phone number on your dog's collar, just in case."
+ },
+ "Dog Words": {
+  "words": [
+   "CANINE",
+   "PUP",
+   "POOCH",
+   "HOUND",
+   "MUTT",
+   "DOGGO",
+   "TAILWAGGER",
+   "FIDO",
+   "FURRY",
+   "FLOOF",
+   "CUR",
+   "COMPANION"
+  ],
+  "fact": "The word canine comes from canis, the Latin word for dog."
+ },
+ "Doggy Bakery": {
+  "words": [
+   "BISCUIT",
+   "PUPCAKE",
+   "BONE",
+   "COOKIE",
+   "PEANUTBUTTER",
+   "CAROB",
+   "PUMPKIN",
+   "OATS",
+   "BANANA",
+   "YOGURT",
+   "BIRTHDAY",
+   "CANDLE"
+  ],
+  "fact": "If you share peanut butter, check it has no xylitol, which is toxic to dogs."
+ },
+ "Loyal Friends": {
+  "words": [
+   "LOYAL",
+   "FAITHFUL",
+   "GENTLE",
+   "BRAVE",
+   "KIND",
+   "PATIENT",
+   "PLAYFUL",
+   "SMART",
+   "LOVING",
+   "CALM",
+   "HAPPY",
+   "TRUE"
+  ],
+  "fact": "Dogs have lived alongside people for many thousands of years."
+ },
+ "Around the House": {
+  "words": [
+   "DOORMAT",
+   "WINDOW",
+   "COUCH",
+   "STAIRS",
+   "KITCHEN",
+   "BACKYARD",
+   "PORCH",
+   "GARDEN",
+   "LAUNDRY",
+   "HALLWAY",
+   "RUG",
+   "BED"
+  ],
+  "fact": "Many dogs love to watch the world go by from a sunny window."
+ },
+ "Dog and Cat Friends": {
+  "words": [
+   "FRIENDS",
+   "CAT",
+   "DOG",
+   "NAP",
+   "SHARE",
+   "CHASE",
+   "PURR",
+   "WAG",
+   "SNIFF",
+   "CUDDLE",
+   "BOND",
+   "PEACE"
+  ],
+  "fact": "Introduce a new dog and cat slowly, with short, calm meetings."
+ },
+ "Doodle Dogs": {
+  "words": [
+   "GOLDENDOODLE",
+   "LABRADOODLE",
+   "CAVAPOO",
+   "COCKAPOO",
+   "MALTIPOO",
+   "SCHNOODLE",
+   "BERNEDOODLE",
+   "YORKIPOO",
+   "SHEEPADOODLE",
+   "AUSSIEDOODLE",
+   "CURLY",
+   "FLUFFY"
+  ],
+  "fact": "Doodles are mixes of the Poodle and another breed."
+ },
+ "Toy Breeds": {
+  "words": [
+   "TOYPOODLE",
+   "PUG",
+   "MALTESE",
+   "PAPILLON",
+   "POMERANIAN",
+   "CHIHUAHUA",
+   "HAVANESE",
+   "SHIHTZU",
+   "YORKIE",
+   "PEKINGESE",
+   "CAVALIER",
+   "AFFENPINSCHER"
+  ],
+  "fact": "Papillon means butterfly in French, after the breed's winged ears."
+ },
+ "Puppy Firsts": {
+  "words": [
+   "FIRSTNIGHT",
+   "BATH",
+   "COLLAR",
+   "WALK",
+   "VET",
+   "TOY",
+   "SNOW",
+   "CAR",
+   "NAME",
+   "HOME",
+   "SLEEP",
+   "FRIEND"
+  ],
+  "fact": "A ticking clock or a worn T-shirt can comfort a puppy on its first night."
+ },
+ "Trick Show": {
+  "words": [
+   "ROLLOVER",
+   "PLAYDEAD",
+   "HIGHFIVE",
+   "SPIN",
+   "BOW",
+   "WAVE",
+   "BEG",
+   "CRAWL",
+   "JUMP",
+   "SPEAK",
+   "HUG",
+   "BALANCE"
+  ],
+  "fact": "Teach one new trick at a time, in tiny steps with lots of praise."
+ },
+ "Doggy Spa": {
+  "words": [
+   "MASSAGE",
+   "BRUSH",
+   "PAWBALM",
+   "BLOWOUT",
+   "BUBBLES",
+   "TOWEL",
+   "NAILS",
+   "BANDANA",
+   "RELAX",
+   "PAMPER",
+   "CALM",
+   "SOFT"
+  ],
+  "fact": "Get puppies used to having their paws handled; nail trims become easier."
+ },
+ "Retriever Fun": {
+  "words": [
+   "GOLDEN",
+   "LABRADOR",
+   "FLATCOAT",
+   "CURLYCOAT",
+   "TOLLER",
+   "CHESAPEAKE",
+   "WATER",
+   "DUCK",
+   "FETCH",
+   "SWIM",
+   "SOFTMOUTH",
+   "HAPPY"
+  ],
+  "fact": "The Duck Tolling Retriever lures ducks closer by playing at the shore."
+ },
+ "Spaniel Family": {
+  "words": [
+   "COCKER",
+   "SPRINGER",
+   "CAVALIER",
+   "BRITTANY",
+   "CLUMBER",
+   "SUSSEX",
+   "FIELD",
+   "BOYKIN",
+   "WATER",
+   "KINGCHARLES",
+   "TIBETAN",
+   "PAPILLON"
+  ],
+  "fact": "The name spaniel is thought to come from an old word meaning Spanish."
+ },
+ "Dog Sports": {
+  "words": [
+   "AGILITY",
+   "FLYBALL",
+   "DOCKDIVING",
+   "HERDING",
+   "TRACKING",
+   "RALLY",
+   "OBEDIENCE",
+   "NOSEWORK",
+   "CANICROSS",
+   "DISCDOG",
+   "LURECOURSING",
+   "SCHUTZHUND"
+  ],
+  "fact": "In flyball, relay teams of dogs race over jumps to fetch a ball."
+ },
+ "Bones and Chews": {
+  "words": [
+   "BONE",
+   "ANTLER",
+   "CHEWSTICK",
+   "DENTAL",
+   "CARROT",
+   "ROPE",
+   "NYLON",
+   "BISCUIT",
+   "JERKY",
+   "GNAW",
+   "CRUNCH",
+   "BURY"
+  ],
+  "fact": "Watch your dog with new chews and take away pieces small enough to swallow."
+ },
+ "Golden Oldies": {
+  "words": [
+   "GRAYMUZZLE",
+   "GENTLE",
+   "SLOW",
+   "WISE",
+   "NAPS",
+   "SOFTBED",
+   "RAMP",
+   "JOINTS",
+   "PATIENCE",
+   "STROLLS",
+   "LOYAL",
+   "CHERISH"
+  ],
+  "fact": "Small breeds often live longer than large ones, many into their teens."
+ },
+ "Dressed Up": {
+  "words": [
+   "BANDANA",
+   "BOWTIE",
+   "SWEATER",
+   "RAINCOAT",
+   "HAT",
+   "BOOTIES",
+   "COLLAR",
+   "CHARM",
+   "PLAID",
+   "POLKADOT",
+   "STRIPES",
+   "COSTUME"
+  ],
+  "fact": "Choose dog clothes that never cover the eyes or squeeze the chest."
+ },
+ "Farm Dogs": {
+  "words": [
+   "BARN",
+   "TRACTOR",
+   "SHEEP",
+   "CATTLE",
+   "GOATS",
+   "CHICKENS",
+   "FIELD",
+   "HAY",
+   "FENCE",
+   "PATROL",
+   "FARMER",
+   "HERDER"
+  ],
+  "fact": "Livestock guardian dogs live with the flock and protect it from predators."
+ },
+ "Water Dogs": {
+  "words": [
+   "SWIM",
+   "LAKE",
+   "DOCK",
+   "DIVE",
+   "SPLASH",
+   "LIFEJACKET",
+   "PORTIE",
+   "NEWFIE",
+   "LAB",
+   "RETRIEVE",
+   "PADDLE",
+   "WAVES"
+  ],
+  "fact": "Even strong swimmers tire; a dog life jacket is wise on boats."
+ },
+ "Dog Love": {
+  "words": [
+   "LICK",
+   "NUZZLE",
+   "LEAN",
+   "SNUGGLE",
+   "GAZE",
+   "WAG",
+   "HUG",
+   "PAWSHAKE",
+   "KISS",
+   "COMFORT",
+   "TRUST",
+   "BOND"
+  ],
+  "fact": "When a dog leans against you, it is often a sign of trust and affection."
+ },
+ "Doggy Birthday": {
+  "words": [
+   "PARTY",
+   "HAT",
+   "PUPCAKE",
+   "CANDLE",
+   "GIFT",
+   "BANDANA",
+   "BALLOON",
+   "FRIENDS",
+   "TREATS",
+   "SING",
+   "TOYS",
+   "GOTCHADAY"
+  ],
+  "fact": "Many owners celebrate a gotcha day, the day their dog joined the family."
+ },
+ "American Breeds": {
+  "words": [
+   "BOSTONTERRIER",
+   "COONHOUND",
+   "CHESAPEAKE",
+   "MALAMUTE",
+   "AUSSIE",
+   "BOYKIN",
+   "CATAHOULA",
+   "RATTERRIER",
+   "PLOTT",
+   "BLUETICK",
+   "REDBONE",
+   "TOYFOXTERRIER"
+  ],
+  "fact": "The Boston Terrier, nicknamed the American Gentleman, was bred in Boston."
+ },
+ "Guard Dogs": {
+  "words": [
+   "ROTTWEILER",
+   "DOBERMAN",
+   "MASTIFF",
+   "CANECORSO",
+   "AKITA",
+   "BOXER",
+   "KOMONDOR",
+   "KUVASZ",
+   "BOERBOEL",
+   "ANATOLIAN",
+   "SHEPHERD",
+   "WATCHFUL"
+  ],
+  "fact": "The Komondor's white coat forms long cords that look like a mop."
+ },
+ "Puppy Proofing": {
+  "words": [
+   "GATE",
+   "CORDS",
+   "SHOES",
+   "TRASH",
+   "LID",
+   "PLANTS",
+   "BLANKET",
+   "CRATE",
+   "CHEWTOYS",
+   "PEN",
+   "LATCH",
+   "CABINET"
+  ],
+  "fact": "Tuck away cords and shoes; to a puppy, they look just like chew toys."
+ },
+ "Dog-Friendly Garden": {
+  "words": [
+   "GRASS",
+   "PATH",
+   "SHADE",
+   "FENCE",
+   "SANDBOX",
+   "WATERBOWL",
+   "PATIO",
+   "HEDGE",
+   "GATE",
+   "LAWN",
+   "HOSE",
+   "KENNEL"
+  ],
+  "fact": "Some garden plants, such as sago palm and azaleas, are toxic to dogs."
+ },
+ "Wild Cousins": {
+  "words": [
+   "WOLF",
+   "COYOTE",
+   "FOX",
+   "DINGO",
+   "JACKAL",
+   "PACK",
+   "HOWL",
+   "DEN",
+   "WILD",
+   "FOREST",
+   "MOON",
+   "ANCESTOR"
+  ],
+  "fact": "Dogs and gray wolves share a common ancestor from long ago."
+ },
+ "Dog Detectives": {
+  "words": [
+   "SNIFF",
+   "CLUE",
+   "TRAIL",
+   "TRACK",
+   "FIND",
+   "SEARCH",
+   "ALERT",
+   "HANDLER",
+   "VEST",
+   "BADGE",
+   "AIRPORT",
+   "BAGGAGE"
+  ],
+  "fact": "Detection dogs at airports help find hidden food and plants in luggage."
+ },
+ "Therapy Dogs": {
+  "words": [
+   "HOSPITAL",
+   "SCHOOL",
+   "LIBRARY",
+   "VISIT",
+   "CALM",
+   "COMFORT",
+   "SMILE",
+   "READING",
+   "PATIENTS",
+   "NURSINGHOME",
+   "GENTLE",
+   "KINDNESS"
+  ],
+  "fact": "Some libraries let children practice reading aloud to calm therapy dogs."
+ },
+ "The Sled Team": {
+  "words": [
+   "LEAD",
+   "SWING",
+   "TEAM",
+   "WHEEL",
+   "MUSHER",
+   "GANGLINE",
+   "HARNESS",
+   "BOOTIES",
+   "TRAIL",
+   "SNOW",
+   "SLED",
+   "HIKE"
+  ],
+  "fact": "In a sled team, the dogs closest to the sled are called wheel dogs."
+ },
+ "Road Trip": {
+  "words": [
+   "CAR",
+   "SEATBELT",
+   "CRATE",
+   "WINDOW",
+   "MAP",
+   "SNACKS",
+   "WATER",
+   "STOPS",
+   "MOTEL",
+   "BLANKET",
+   "SCENERY",
+   "ADVENTURE"
+  ],
+  "fact": "Never leave a dog alone in a parked car; it can heat up dangerously fast."
+ },
+ "Seeing Spots": {
+  "words": [
+   "DALMATIAN",
+   "SPOTS",
+   "FIREHOUSE",
+   "CARRIAGE",
+   "COACH",
+   "HORSES",
+   "RUNNER",
+   "DOTS",
+   "WHITE",
+   "BLACK",
+   "LIVER",
+   "ATHLETE"
+  ],
+  "fact": "Dalmatians once ran beside horse-drawn carriages as guard dogs."
+ },
+ "Stretch and Play": {
+  "words": [
+   "STRETCH",
+   "YAWN",
+   "SHAKE",
+   "ROLL",
+   "WIGGLE",
+   "SCRATCH",
+   "BOW",
+   "REACH",
+   "TWIST",
+   "DIG",
+   "PLAY",
+   "RELAX"
+  ],
+  "fact": "Dogs often stretch into a long bow after waking, like a yoga pose."
+ },
+ "Mutts and Mixes": {
+  "words": [
+   "MUTT",
+   "MIXEDBREED",
+   "CROSSBREED",
+   "RESCUE",
+   "UNIQUE",
+   "SHELTER",
+   "MYSTERY",
+   "DNATEST",
+   "ONEOFAKIND",
+   "LOVABLE",
+   "SURPRISE",
+   "FAVORITE"
+  ],
+  "fact": "A DNA test can reveal the surprising breeds inside a mixed-breed dog."
+ },
+ "Short Snouts": {
+  "words": [
+   "PUG",
+   "BULLDOG",
+   "FRENCHIE",
+   "BOXER",
+   "SHIHTZU",
+   "PEKINGESE",
+   "BOSTON",
+   "JAPANESECHIN",
+   "LHASAAPSO",
+   "GRIFFON",
+   "MASTIFF",
+   "CAVALIER"
+  ],
+  "fact": "Flat-faced dogs overheat easily, so keep them cool on hot days."
+ },
+ "Tags and Chips": {
+  "words": [
+   "TAG",
+   "MICROCHIP",
+   "NAME",
+   "PHONE",
+   "ADDRESS",
+   "LICENSE",
+   "COLLAR",
+   "ENGRAVE",
+   "SCANNER",
+   "RABIES",
+   "RECORD",
+   "HOME"
+  ],
+  "fact": "Update your dog's microchip details when you move or change phones."
+ },
+ "Lap Dogs": {
+  "words": [
+   "LAP",
+   "CUDDLE",
+   "COUCH",
+   "BLANKET",
+   "SNUGGLE",
+   "CAVALIER",
+   "MALTESE",
+   "POMERANIAN",
+   "TOYPOODLE",
+   "HAVANESE",
+   "BOLOGNESE",
+   "COTON"
+  ],
+  "fact": "The Cavalier King Charles Spaniel is named after King Charles II of England."
+ },
+ "Dog Days of Summer": {
+  "words": [
+   "SIRIUS",
+   "DOGSTAR",
+   "HEAT",
+   "JULY",
+   "AUGUST",
+   "HAMMOCK",
+   "LEMONADE",
+   "SHADE",
+   "SUNSHINE",
+   "LAZY",
+   "PORCH",
+   "BREEZE"
+  ],
+  "fact": "The dog days of summer are named after Sirius, the Dog Star."
+ },
+ "Doggy Manners": {
+  "words": [
+   "POLITE",
+   "WAIT",
+   "GENTLE",
+   "LOOSELEASH",
+   "GREET",
+   "CALM",
+   "QUIET",
+   "SETTLE",
+   "PATIENT",
+   "SHARE",
+   "LEAVEIT",
+   "RECALL"
+  ],
+  "fact": "Practice coming when called in a quiet yard before trying it at a park."
+ },
+ "Canine Senses": {
+  "words": [
+   "SMELL",
+   "HEARING",
+   "SIGHT",
+   "TASTE",
+   "TOUCH",
+   "WHISKERS",
+   "EARS",
+   "NOSE",
+   "EYES",
+   "PADS",
+   "NIGHTVISION",
+   "MOTION"
+  ],
+  "fact": "Dogs can hear high-pitched sounds that people cannot hear at all."
+ },
+ "Big and Fluffy": {
+  "words": [
+   "SAMOYED",
+   "MALAMUTE",
+   "CHOWCHOW",
+   "KEESHOND",
+   "NEWFIE",
+   "BERNESE",
+   "COLLIE",
+   "PYRENEES",
+   "LEONBERGER",
+   "EURASIER",
+   "AKITA",
+   "KUVASZ"
+  ],
+  "fact": "Samoyeds are known for the Sammy smile, their upturned mouth corners."
+ },
+ "The Walking Bag": {
+  "words": [
+   "LEASH",
+   "POOPBAGS",
+   "TREATS",
+   "WATER",
+   "BOWL",
+   "TOWEL",
+   "WHISTLE",
+   "FLASHLIGHT",
+   "BALL",
+   "PHONE",
+   "KEYS",
+   "SNACKS"
+  ],
+  "fact": "A reflective leash and a small light make evening walks safer."
+ },
+ "Training Tools": {
+  "words": [
+   "CLICKER",
+   "TREATPOUCH",
+   "LEASH",
+   "LONGLINE",
+   "TARGET",
+   "MAT",
+   "WHISTLE",
+   "CRATE",
+   "TOY",
+   "PRAISE",
+   "HARNESS",
+   "MARKER"
+  ],
+  "fact": "A clicker marks the exact moment your dog does the right thing."
+ },
+ "Growing Up": {
+  "words": [
+   "NEWBORN",
+   "NURSING",
+   "WEANING",
+   "TEETHING",
+   "SOCIAL",
+   "ADOLESCENT",
+   "ADULT",
+   "SENIOR",
+   "GROWTH",
+   "WEIGH",
+   "MILESTONE",
+   "LEARNING"
+  ],
+  "fact": "Most puppies have lost their baby teeth by about six months old."
+ },
+ "Paw Prints": {
+  "words": [
+   "PAW",
+   "PRINT",
+   "TRACKS",
+   "MUDDY",
+   "CLAY",
+   "KEEPSAKE",
+   "STAMP",
+   "PATH",
+   "SNOW",
+   "SAND",
+   "FLOOR",
+   "PADS"
+  ],
+  "fact": "Press your dog's paw into salt dough to make a lasting keepsake."
+ },
+ "Brain Games": {
+  "words": [
+   "PUZZLE",
+   "SNUFFLEMAT",
+   "HIDE",
+   "SEEK",
+   "SHELLGAME",
+   "LICKMAT",
+   "NOSEWORK",
+   "FIND",
+   "TRICKS",
+   "FEEDER",
+   "CHALLENGE",
+   "THINK"
+  ],
+  "fact": "Sniffing games work a dog's brain and can tire it out like a good walk."
+ },
+ "Dog-Friendly Places": {
+  "words": [
+   "PARK",
+   "CAFE",
+   "BEACH",
+   "TRAIL",
+   "STORE",
+   "HOTEL",
+   "PATIO",
+   "OFFICE",
+   "FARMERSMARKET",
+   "CAMPGROUND",
+   "BOOKSHOP",
+   "DOGRUN"
+  ],
+  "fact": "Call ahead; many cafes welcome well-behaved dogs on their patio."
+ },
+ "Corgi Corner": {
+  "words": [
+   "CORGI",
+   "PEMBROKE",
+   "CARDIGAN",
+   "WELSH",
+   "HERDING",
+   "SHORTLEGS",
+   "FLUFFY",
+   "LOAF",
+   "SPLOOT",
+   "STUBBY",
+   "ROYAL",
+   "CATTLE"
+  ],
+  "fact": "Cardigan Welsh Corgis have long tails; many Pembrokes have short ones."
+ },
+ "Dachshund Delights": {
+  "words": [
+   "DACHSHUND",
+   "DOXIE",
+   "WIENER",
+   "BADGER",
+   "LONGBODY",
+   "SHORTLEGS",
+   "SMOOTH",
+   "WIREHAIRED",
+   "LONGHAIRED",
+   "BRAVE",
+   "BURROW",
+   "STUBBORN"
+  ],
+  "fact": "Dachshund means badger dog in German."
+ },
+ "Beagle Buddies": {
+  "words": [
+   "BEAGLE",
+   "BAY",
+   "HOWL",
+   "NOSE",
+   "TRACK",
+   "RABBIT",
+   "PACK",
+   "TRICOLOR",
+   "EARS",
+   "SNIFF",
+   "TAIL",
+   "FIELD"
+  ],
+  "fact": "Beagles were bred to hunt rabbits in packs."
+ },
+ "Golden Hearts": {
+  "words": [
+   "GOLDEN",
+   "RETRIEVER",
+   "FEATHERING",
+   "SMILE",
+   "GENTLE",
+   "FRIENDLY",
+   "SWIM",
+   "TENNISBALL",
+   "SOFTMOUTH",
+   "LOYAL",
+   "FAMILY",
+   "SUNNY"
+  ],
+  "fact": "Golden Retrievers were first developed in Scotland in the 1800s."
+ },
+ "Poodle Parade": {
+  "words": [
+   "POODLE",
+   "STANDARD",
+   "MINIATURE",
+   "TOY",
+   "CURLS",
+   "POMPOM",
+   "CLIP",
+   "SMART",
+   "ELEGANT",
+   "SWIMMER",
+   "APRICOT",
+   "FRENCH"
+  ],
+  "fact": "The fancy poodle clip began as a way to help them swim and keep joints warm."
+ },
+ "Husky Howl": {
+  "words": [
+   "HUSKY",
+   "SIBERIAN",
+   "BLUEEYES",
+   "HOWL",
+   "SLED",
+   "SNOW",
+   "MASK",
+   "TALKATIVE",
+   "ENERGY",
+   "PACK",
+   "DIGGER",
+   "WOOLY"
+  ],
+  "fact": "Some Siberian Huskies have one blue eye and one brown eye."
+ },
+ "Comfy Beds": {
+  "words": [
+   "BED",
+   "CUSHION",
+   "ORTHOPEDIC",
+   "CRATEMAT",
+   "BOLSTER",
+   "DONUT",
+   "BLANKET",
+   "COT",
+   "PILLOW",
+   "CAVE",
+   "NEST",
+   "HAMMOCK"
+  ],
+  "fact": "Dogs often circle before lying down, an old habit of making a cozy nest."
+ },
+ "Why We Love Dogs": {
+  "words": [
+   "LOYALTY",
+   "JOY",
+   "LAUGHTER",
+   "COMPANY",
+   "COMFORT",
+   "WALKS",
+   "GREETINGS",
+   "CUDDLES",
+   "TRUST",
+   "FUN",
+   "HEALTH",
+   "FRIENDSHIP"
+  ],
+  "fact": "A daily dog walk is good exercise for both of you."
+ },
+ "Dog Sayings": {
+  "words": [
+   "DOGDAYS",
+   "TOPDOG",
+   "UNDERDOG",
+   "DOGTIRED",
+   "DOGHOUSE",
+   "PUPPYLOVE",
+   "DOGEARED",
+   "SHAGGY",
+   "DOGGYBAG",
+   "DOGPADDLE",
+   "SITTINGPRETTY",
+   "HOUNDED"
+  ],
+  "fact": "A dog-eared page has its corner folded down, like a floppy ear."
+ },
+ "Best Friends Forever": {
+  "words": [
+   "BESTFRIEND",
+   "FOREVER",
+   "BOND",
+   "PAL",
+   "BUDDY",
+   "SIDEKICK",
+   "COMPANION",
+   "TEAMMATE",
+   "PARTNER",
+   "FAMILY",
+   "HOME",
+   "HEART"
+  ],
+  "fact": "Dogs can learn to read our facial expressions and tone of voice."
+ },
+ "Good Night, Pup": {
+  "words": [
+   "GOODNIGHT",
+   "BEDTIME",
+   "LULLABY",
+   "DREAMS",
+   "MOON",
+   "STARS",
+   "BLANKET",
+   "SNUGGLE",
+   "SNORE",
+   "SLEEPY",
+   "YAWN",
+   "TUCKEDIN"
+  ],
+  "fact": "A calm evening walk and a regular bedtime help dogs settle for the night."
+ }
+}
