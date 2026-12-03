@@ -769,7 +769,9 @@ def draw_spine(c, sx0, spine, H, pal, cfg, with_text=True):
     while stringWidth(text, BOLD, size) > H - 2.5 * IN and size > 6:
         size -= 0.5
     c.saveState()
-    c.translate(sx0 + spine / 2 + size * 0.35, H / 2)
+    # rotated -90: glyphs grow toward +x, so shift the baseline left by half the cap height
+    # to centre the text across the spine (KDP wants >= 0.0625 in from each spine edge)
+    c.translate(sx0 + spine / 2 - size * 0.36, H / 2)
     c.rotate(-90)
     c.setFillColor(white)
     c.setFont(BOLD, size)
