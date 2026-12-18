@@ -232,6 +232,26 @@ class TestDogsEdition(unittest.TestCase):
         self.assertIn("DOGS", PdfReader(cover).pages[0].extract_text())
 
 
+class TestSpineText(unittest.TestCase):
+    def test_spine_text_centered_with_kdp_margins(self):
+        """KDP: spine text >= 0.0625 in from the spine edges and >= 0.375 in from top and bottom."""
+        import pdfplumber
+        for name in ("birds", "baking", "dogs"):
+            with open(os.path.join(ROOT, "data", f"book.{name}.json"), encoding="utf-8") as f:
+                cfg = json.load(f)
+            out = os.path.join(tempfile.mkdtemp(), "c.pdf")
+            d = gc.build(cfg, 132, out)
+            page = pdfplumber.open(out).pages[0]
+            sx0 = gc.BLEED * 72 + gc.TRIM_W * 72
+            sx1 = sx0 + d["spine_in"] * 72
+            ch = [c for c in page.chars if c["x1"] > sx0 - 1 and c["x0"] < sx1 + 1]
+            self.assertTrue(ch, name)
+            self.assertGreaterEqual(min(c["x0"] for c in ch) - sx0, 0.0625 * 72, name)
+            self.assertGreaterEqual(sx1 - max(c["x1"] for c in ch), 0.0625 * 72, name)
+            self.assertGreaterEqual(min(c["top"] for c in ch), 0.375 * 72 + gc.BLEED * 72, name)
+            self.assertGreaterEqual(page.height - max(c["bottom"] for c in ch), 0.375 * 72 + gc.BLEED * 72, name)
+
+
 class TestThemeData(unittest.TestCase):
     def test_no_word_hidden_inside_another(self):
         """A word inside another word of the same puzzle (BERRY / RASPBERRY) confuses solvers."""
